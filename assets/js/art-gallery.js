@@ -29,32 +29,14 @@
           title: "Mesob & Shared Meal",
           image: "assets/img/portfolio/New year with Ego.jpg",
           description:
-            "Communal dining around a mesob — hands breaking injera together, patterned shawl, and Amharic dialogue. A New Year piece about food, family, and tradition.",
+            "Communal dining around a mesob — hands breaking injera together, Ego experiencing Doro First Time n tradition.",
         },
         {
           id: "enkutatash-evil-margaret",
           title: "Evil Margaret — Flower Comic",
           image: "assets/img/portfolio/New year with Evil Margaret.jpg",
           description:
-            "Four-panel comic: Margaret gathers Adey Abeba with shears and big personality — humor, yellow flower accents, and Enkutatash spirit in sequential art.",
-        },
-      ],
-    },
-    {
-      id: "halloween",
-      label: "Halloween",
-      pieces: [
-        {
-          id: "halloween-horror-family",
-          title: "Horror Family",
-          image: "assets/img/portfolio/Horror Family.jpg",
-          description: "A Halloween-themed horror family illustration.",
-        },
-        {
-          id: "halloween-moonlight-tamed-hyena",
-          title: "Moonlight — Tamed Hyena",
-          image: "assets/img/portfolio/Moonligth  Tamed heyena.jpg",
-          description: "A Halloween-themed illustration of a tamed hyena in moonlight.",
+            "Four-panel comic: Margaret gathers Adey Abeba with shears and big personality — humor, Adeye Ababa, and Enkutatash spirit in sequential art.",
         },
       ],
     },
@@ -65,11 +47,8 @@
         {
           id: "christmas-slot",
           title: "Christmas collection",
-          image: null,
-          placeholder: "christmas",
-          placeholderEmoji: "🎄",
-          placeholderText: "Add Christmas art to the Christmas `pieces` array",
-          description: "Stack multiple holiday drawings in one collection — filter by Christmas to browse only those pieces.",
+          image: "assets/img/portfolio/christmassArt.jpg",
+          description: "A lil early christmass gathering! Ababa Gena came to bless his buddie Santa, Elf found love n Grinch Jealousy. Just drawing n ving fun at z same time",
         },
       ],
     },
